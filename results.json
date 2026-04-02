@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2026-04-02T08:11:27.781714Z",
+    "sites": [
+      {
+        "url": "https://example.com",
+        "error": "fetch failed",
+        "counts": {}
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Web_scraping",
+        "error": "fetch failed",
+        "counts": {}
+      }
+    ]
+  }
+]
