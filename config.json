@@ -1,0 +1,10 @@
+{
+  "words": ["python", "scraper"],
+  "urls": [
+    "https://example.com",
+    "https://en.wikipedia.org/wiki/Web_scraping"
+  ],
+  "interval_minutes": 60,
+  "results_file": "results.json",
+  "case_sensitive": false
+}
